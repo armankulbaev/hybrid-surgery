@@ -1,0 +1,83 @@
+{
+  "model": "unsloth/Qwen2.5-Coder-0.5B-Instruct",
+  "recipe": null,
+  "tag": "baseline",
+  "pass_rate": 21.428571428571427,
+  "ok": 3,
+  "n": 14,
+  "tok_per_s": 23.35,
+  "gen_seconds": 220.7,
+  "vram_peak_gb": 0.952,
+  "details": [
+    {
+      "id": "ev_vowel_words",
+      "domain": "eval_text",
+      "ok": false
+    },
+    {
+      "id": "ev_longest_word",
+      "domain": "eval_text",
+      "ok": false
+    },
+    {
+      "id": "ev_is_armstrong",
+      "domain": "eval_math",
+      "ok": true
+    },
+    {
+      "id": "ev_digital_root",
+      "domain": "eval_math",
+      "ok": false
+    },
+    {
+      "id": "ev_temperature",
+      "domain": "eval_oop",
+      "ok": false
+    },
+    {
+      "id": "ev_rotate_list",
+      "domain": "eval_algorithms",
+      "ok": false
+    },
+    {
+      "id": "it_fibonacci_gen",
+      "domain": "iterators",
+      "ok": true
+    },
+    {
+      "id": "math_sieve_primes",
+      "domain": "math",
+      "ok": true
+    },
+    {
+      "id": "txt_mask_emails",
+      "domain": "text",
+      "ok": false
+    },
+    {
+      "id": "oop_vector_class",
+      "domain": "oop",
+      "ok": false
+    },
+    {
+      "id": "dt_is_weekend",
+      "domain": "datetime",
+      "ok": false
+    },
+    {
+      "id": "col_group_by_key",
+      "domain": "collections",
+      "ok": false
+    },
+    {
+      "id": "col_group_anagrams",
+      "domain": "collections",
+      "ok": false
+    },
+    {
+      "id": "txt_unique_in_order",
+      "domain": "text",
+      "ok": false
+    }
+  ]
+}

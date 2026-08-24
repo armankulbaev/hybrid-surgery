@@ -1,0 +1,17 @@
+# captured tensors and heavy artifacts
+captures/
+*.pt.tmp
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# trained adapters are committed intentionally (checkpoints/),
+# but ignore anything stray in project root
+*.pt
+!checkpoints/*.pt
+
+# tooling
+tools/
+.ghtoken

@@ -1,0 +1,18 @@
+{
+  "model": "unsloth/Qwen2.5-Coder-0.5B-Instruct",
+  "replaced": [
+    {
+      "idx": 11,
+      "gdn": {
+        "head_dim": 64,
+        "num_heads": 7,
+        "expand_v": 2.0,
+        "use_short_conv": true,
+        "conv_size": 4,
+        "mode": "chunk",
+        "hidden_size": 896
+      },
+      "adapter_state": "L11_gdn.pt"
+    }
+  ]
+}
